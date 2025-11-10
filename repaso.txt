@@ -1,0 +1,7 @@
+pasos para buscar un primer 
+1- entras al NCBI y buscas un nucleotido de tu organismo, elige una secuencia corta
+2- una vez dentro , ubica tu secuencia  en formato fasta.
+3- en google buscas NCBI primer blast, es la primera opcion se te abre una interfaz donde te permite poner tu secuencia fasta y mediante unos analisis te da cebadores para diseñar tus primers3
+4- pegas la secuencia, no cambias ningun dato mas , pones obtener cebadores y listo
+5- para una validacion copias las secuencias de los primers rivers y forward y si te da tu misma secuencia eso quiere decir que es un primer especifico
+ 
